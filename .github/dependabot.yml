@@ -1,0 +1,13 @@
+# Dependabot version updates for the actions in .github/workflows (the repository has no package
+# manifests). Merge locally, never in the web UI.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+      day: "monday"
+    open-pull-requests-limit: 1
+    groups:
+      github-actions:
+        patterns: ["*"]
